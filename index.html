@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juegos Famosos</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #efefef;
+        }
+
+
+        header {
+            background-color: #111;
+            color: white;
+            padding: 25px;
+            text-align: center;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+
+        .main-container {
+            display: flex;
+            padding: 40px;
+            gap: 40px;
+        }
+
+
+        .sidebar {
+            background-color: white;
+            width: 260px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar h2 {
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 1.6rem;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sidebar li {
+            margin: 18px 0;
+            font-size: 1.2rem;
+            cursor: pointer;
+        }
+
+
+        .content {
+            flex: 1;
+        }
+
+        .content h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+
+        .card-container {
+            display: flex;
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            width: 260px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+            padding-bottom: 15px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 12px 12px 0 0;
+        }
+
+        .card h3 {
+            margin: 15px;
+            font-size: 1.3rem;
+        }
+
+        .card p {
+            margin: 0 15px 15px 15px;
+            color: #444;
+        }
+
+
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 45px;
+            margin-top: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        Juegos Más Famosos 2025
+    </header>
+
+    <div class="main-container">
+
+
+        <aside class="sidebar">
+            <h2>Menú</h2>
+            <ul>
+                <li>Fortnite</li>
+                <li>GTA V</li>
+                <li>Minecraft</li>
+
+            </ul>
+        </aside>
+
+
+        <section class="content">
+            <h2>Top Jueguitos Famosos</h2>
+
+            <div class="card-container">
+
+
+                <div class="card">
+                    <img src="fortnite.png" alt="Fortnite">
+                    <h3>Fortnite</h3>
+                    <p>Uno de los battle royale más jugados del mundo.</p>
+                </div>
+
+
+                <div class="card">
+                    <img src="gta v.png" alt="Gta V">
+                    <h3>GTA V</h3>
+                    <p>Un mundo abierto lleno de acción, caos y libertad total.</p>
+                </div>
+
+
+                <div class="card">
+                    <img src="minecraft.png" alt="Minecraft">
+                    <h3>Minecraft</h3>
+                    <p>Creatividad infinita en un universo de bloques.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        © 2025 Juegos Famosos
+    </footer>
+
+</body>
+
+</html>
